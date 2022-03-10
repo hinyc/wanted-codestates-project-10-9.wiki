@@ -2,7 +2,10 @@
 
 ### **TESK 생성 규칙**
 
-1. 
+1. Root-Task에서 항목별로 새로운 Task를 만들어서 진행.
+
+2. 새로쪼개진 Task이름 형식, ex) [task title] + [optional message] = `[Feat] 로그인 기능구현`
+<br/>📌 commit rules와 동일하며 이슈번호 생략
 
 <br />
 
